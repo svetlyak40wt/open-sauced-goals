@@ -1,7 +1,7 @@
 [
   {
     "full_name": "everton/lisp-over-linux",
-    "stargazers_count": 6,
+    "stargazers_count": 7,
     "open_issues_count": 0,
     "forks_count": 0
   },
@@ -19,15 +19,15 @@
   },
   {
     "full_name": "trailofbits/skills",
-    "stargazers_count": 8639,
-    "open_issues_count": 183,
-    "forks_count": 754
+    "stargazers_count": 8709,
+    "open_issues_count": 187,
+    "forks_count": 763
   },
   {
     "full_name": "lambda-symbolics/autolith",
-    "stargazers_count": 742,
-    "open_issues_count": 21,
-    "forks_count": 65
+    "stargazers_count": 774,
+    "open_issues_count": 19,
+    "forks_count": 68
   },
   {
     "full_name": "kukutz/quill",
@@ -74,7 +74,7 @@
   {
     "full_name": "Alba-Intelligence/cl-tron-mcp",
     "stargazers_count": 9,
-    "open_issues_count": 1,
+    "open_issues_count": 2,
     "forks_count": 4
   },
   {
@@ -85,7 +85,7 @@
   },
   {
     "full_name": "defendend/Claude-ast-index-search",
-    "stargazers_count": 608,
+    "stargazers_count": 612,
     "open_issues_count": 6,
     "forks_count": 48
   },
@@ -169,9 +169,9 @@
   },
   {
     "full_name": "Beingpax/VoiceInk",
-    "stargazers_count": 7280,
-    "open_issues_count": 177,
-    "forks_count": 1039
+    "stargazers_count": 7304,
+    "open_issues_count": 186,
+    "forks_count": 1043
   },
   {
     "full_name": "yandex-cloud/yc-serverless-live-debug",
