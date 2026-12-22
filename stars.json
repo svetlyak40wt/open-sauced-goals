@@ -1,14 +1,14 @@
 [
   {
     "full_name": "everton/lisp-over-linux",
-    "stargazers_count": 8,
+    "stargazers_count": 12,
     "open_issues_count": 0,
     "forks_count": 0
   },
   {
     "full_name": "atgreen/evergreen",
     "stargazers_count": 72,
-    "open_issues_count": 12,
+    "open_issues_count": 11,
     "forks_count": 4
   },
   {
@@ -19,21 +19,21 @@
   },
   {
     "full_name": "trailofbits/skills",
-    "stargazers_count": 9023,
-    "open_issues_count": 188,
-    "forks_count": 802
+    "stargazers_count": 9084,
+    "open_issues_count": 189,
+    "forks_count": 807
   },
   {
     "full_name": "lambda-symbolics/autolith",
-    "stargazers_count": 946,
-    "open_issues_count": 25,
-    "forks_count": 77
+    "stargazers_count": 980,
+    "open_issues_count": 24,
+    "forks_count": 82
   },
   {
     "full_name": "kukutz/quill",
     "stargazers_count": 8,
     "open_issues_count": 0,
-    "forks_count": 1
+    "forks_count": 2
   },
   {
     "full_name": "dab512/atomic-spec",
@@ -169,9 +169,9 @@
   },
   {
     "full_name": "Beingpax/VoiceInk",
-    "stargazers_count": 7400,
-    "open_issues_count": 196,
-    "forks_count": 1061
+    "stargazers_count": 7432,
+    "open_issues_count": 204,
+    "forks_count": 1066
   },
   {
     "full_name": "yandex-cloud/yc-serverless-live-debug",
